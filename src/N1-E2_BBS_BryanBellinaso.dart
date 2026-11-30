@@ -20,7 +20,7 @@ class Mensagem {
     required this.conteudo,
     required this.visualizacoes,
     this.nova = false,
-  });
+  }) : assert(visualizacoes >= 0, 'visualizacoes nao pode ser negativa');
 }
 
 class Bbs {
