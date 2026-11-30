@@ -1,0 +1,6 @@
+name: bbs_simulator_dart
+description: Simulacao em texto de uma BBS em Dart.
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dev_dependencies:
+  test: ^1.25.0
